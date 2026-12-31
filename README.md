@@ -21,3 +21,4 @@ of Posts and Telecommunications (BUPT).
 ## Contact
 
 - GitHub: [mmZhang03](https://github.com/mmZhang03)
+- Email: mmzhang@bupt.edu.cn
